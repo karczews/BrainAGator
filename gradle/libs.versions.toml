@@ -22,7 +22,7 @@ kotlin = "2.5.0"
 kotlinx-coroutines = "1.11.0"
 kotlinx-atomicfu = "0.33.0"
 kermit = "2.2.0"
-composeBom = "2026.11.01"
+composeBom = "2026.12.00"
 navigation3 = "1.2.0"
 
 [libraries]
