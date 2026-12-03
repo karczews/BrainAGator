@@ -2,7 +2,7 @@
 agp = "9.5.3"
 ktlint = "14.2.0"
 detekt = "2.0.0-alpha.7"
-roborazzi = "1.80.0"
+roborazzi = "1.81.0"
 android-compileSdk = "37"
 android-minSdk = "28"
 android-targetSdk = "36"
