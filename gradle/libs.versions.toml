@@ -1,6 +1,6 @@
 [versions]
 agp = "9.5.3"
-ktlint = "14.2.0"
+ktlint = "15.0.1"
 detekt = "2.0.0-alpha.8"
 roborazzi = "1.81.0"
 android-compileSdk = "37"
